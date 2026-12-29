@@ -53,6 +53,17 @@ Try “Show me three-bedroom homes in Pune under ₹1.2 crore” on a sample cat
 
 ## <img src="./assets/stats.svg" alt="" width="23" align="absmiddle"> My year on GitHub
 
+<a href="https://github.com/vedant27-lab?tab=overview&amp;from=2026-01-01&amp;to=2026-12-31">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vedant27-lab/vedant27-lab/main/assets/contributions-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vedant27-lab/vedant27-lab/main/assets/contributions-light.svg">
+    <img width="100%" src="./assets/contributions-dark.svg" alt="A little computer follows my 186 GitHub contributions across 62 active days, January 1 to December 29, 2026.">
+  </picture>
+</a>
+
+<details>
+<summary><strong>New repositories by month</strong> · 23 public repos in 2026, excluding forks</summary>
+
 <a href="https://github.com/vedant27-lab?tab=repositories">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vedant27-lab/vedant27-lab/main/assets/year-dark.svg?v=2">
@@ -60,6 +71,8 @@ Try “Show me three-bedroom homes in Pune under ₹1.2 crore” on a sample cat
     <img width="100%" src="./assets/year-dark.svg?v=2" alt="23 new public repositories through 29 Dec 2026, excluding forks. Jan 1, Feb 6, Mar 1, Apr 3, May 4, Jun 0, Jul 1, Aug 0, Sep 0, Oct 4, Nov 0, Dec 3.">
   </picture>
 </a>
+
+</details>
 
 <details>
 <summary><strong>Which languages did I use most?</strong> · All public repos, excluding forks</summary>
