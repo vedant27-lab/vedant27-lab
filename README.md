@@ -81,9 +81,9 @@ My [HackerRank budget allocator](https://vedant27-lab.github.io/#orchestrate) hi
 You have &#36;40. A campaign can spend in &#36;5 increments, including zero. This loop tries **4,001 amounts**. Can you get it down to **9** without skipping a valid one?
 
 ```python
-budget_cents = 4000
-for amount in range(budget_cents, -1, -1):
-    evaluate(amount)
+step = -1
+for n in range(4000, -1, step):
+    evaluate(n)
 ```
 
 <details>
