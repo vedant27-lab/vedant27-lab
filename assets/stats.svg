@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" role="img" aria-labelledby="title">
+<title id="title">Repositories</title>
+<style>
+text {font-family: 'DejaVu Sans Mono',Consolas,monospace}
+
+</style>
+<path fill="#f7b366" d="M1 13h6v9H1zm8-6h6v15H9zm8-5h6v20h-6z"/><path fill="#ffe3aa" d="M1 13h6v2H1zm8-6h6v2H9zm8-5h6v2h-6z"/>
+</svg>
